@@ -95,7 +95,7 @@ Returns recent submitted snippets and their explanations.
 
 ### Prerequisites
 
-* Java 21
+* Java 17 or later
 * Node.js and npm
 * Gemini API key
 
